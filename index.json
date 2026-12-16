@@ -1,0 +1,105 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Les's DSH plugins"
+  },
+  "description": {
+    "en": "Self-contained DeepSeek Harness plugins: in-chat search, message timestamps, and session PDF export."
+  },
+  "plugins": [
+    {
+      "name": "@local/dsh-chat-search",
+      "title": {
+        "en": "Search in conversation",
+        "zh": "在当前会话中搜索"
+      },
+      "description": {
+        "en": "Adds a magnifying-glass button to the Session header. Clicking it opens a search bar above the composer for the current conversation: type to match text in the loaded user, steering, and assistant messages, use Previous/Next or Enter/Shift+Enter to move through matches, and click a result to scroll to that message in the Chat view. The current match is outlined. Esc or the Close button hides the search bar; the query stays for the next time it opens. The search covers the loaded conversation window, not older history pages that have not been loaded, and does not search tool-call arguments or injected context rows. Jumping to a matched message requires the Chat view to be visible.",
+        "zh": "在会话标题栏添加一个放大镜按钮。点击后会在输入框上方打开当前对话的搜索栏：输入文字即可匹配已加载的用户、插入消息与助手消息，使用“上一个/下一个”或 Enter/Shift+Enter 在结果间切换，点击结果可在聊天视图中滚动到对应消息，当前匹配会被描边标出。按 Esc 或点击关闭按钮可隐藏搜索栏，查询内容会保留到下次打开。搜索范围是当前已加载的对话窗口，不包含尚未加载的较早历史页，也不会搜索工具调用参数或注入的上下文行；跳转到匹配消息需要当前显示聊天视图。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSI5IiBmaWxsPSIjMkY2RkI1IiBmaWxsLW9wYWNpdHk9IjAuMTQiLz4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE2IiByPSI5IiBmaWxsPSJub25lIiBzdHJva2U9IiMyRjZGQjUiIHN0cm9rZS13aWR0aD0iMi40Ii8+CiAgPHBhdGggZD0iTTIyLjYgMjIuNiAyOSAyOSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMUIzQTYzIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0xMiAxMy41aDhNMTIgMThoNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMkY2RkI1IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8L3N2Zz4K",
+      "author": "lesotter",
+      "repository": {
+        "url": "https://github.com/lesotter/dsh-plugins",
+        "directory": "dsh-chat-search"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1797418592,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/lesotter/dsh-plugins",
+            "commit": "756ebde640d1bbc7aa115f383716093baf1f4763",
+            "path": "dsh-chat-search"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@local/dsh-chat-timestamps",
+      "title": {
+        "en": "Message timestamps",
+        "zh": "消息时间戳"
+      },
+      "description": {
+        "en": "Shows an always-visible date and time stamp above each of your messages and at the end of each assistant reply in Chat. Times are shown in the browser's local time zone with the full date, hour, minute, and second; hovering a stamp shows the full weekday, date, time, and zone. The stamp stays visible on older messages instead of appearing only on hover.",
+        "zh": "在聊天中每条用户消息上方和每条助手回复末尾显示始终可见的日期与时间戳。时间使用浏览器本地时区，显示完整日期、时、分、秒；悬停可查看完整的星期、日期、时间和时区。较早的消息也始终显示时间戳，而不是仅在悬停时出现。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8Y2lyY2xlIGN4PSIxOCIgY3k9IjE5LjUiIHI9IjEwLjUiIGZpbGw9IiMyRjZGQjUiIGZpbGwtb3BhY2l0eT0iMC4xNCIvPgogIDxjaXJjbGUgY3g9IjE4IiBjeT0iMTkuNSIgcj0iMTAuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMkY2RkI1IiBzdHJva2Utd2lkdGg9IjIuNCIvPgogIDxwYXRoIGQ9Ik0xOCAxM3Y2LjhsNC40IDIuNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMUIzQTYzIiBzdHJva2Utd2lkdGg9IjIuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPHJlY3QgeD0iMTEiIHk9IjUuNSIgd2lkdGg9IjE0IiBoZWlnaHQ9IjQiIHJ4PSIyIiBmaWxsPSIjMkY2RkI1Ii8+Cjwvc3ZnPgo=",
+      "author": "lesotter",
+      "repository": {
+        "url": "https://github.com/lesotter/dsh-plugins",
+        "directory": "dsh-chat-timestamps"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1797418592,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/lesotter/dsh-plugins",
+            "commit": "756ebde640d1bbc7aa115f383716093baf1f4763",
+            "path": "dsh-chat-timestamps"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@local/dsh-session-pdf",
+      "title": {
+        "en": "Session PDF export",
+        "zh": "会话 PDF 导出"
+      },
+      "description": {
+        "en": "Adds Export as PDF to a session's more-actions menu and to the right-click menu on a session row. Produces a question-and-answer PDF: each prompt, then the assistant's formatted answer, with a cover page and page numbers.",
+        "zh": "在会话的更多操作菜单和会话行右键菜单中加入“导出为 PDF”。生成问答版 PDF：每条提问加助手的排版后回答，带封面与页码。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJTZXNzaW9uIFBERiBleHBvcnQiPgogIDxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiByeD0iNTYiIGZpbGw9IiMxQjNBNjMiLz4KICA8cGF0aCBkPSJNOTIgNDRoNjBsMzYgMzZ2MTEyYTEyIDEyIDAgMCAxLTEyIDEySDkyYTEyIDEyIDAgMCAxLTEyLTEyVjU2YTEyIDEyIDAgMCAxIDEyLTEyWiIgZmlsbD0iI0Y3RjlGQyIvPgogIDxwYXRoIGQ9Ik0xNTIgNDRsMzYgMzZoLTMwYTYgNiAwIDAgMS02LTZWNDRaIiBmaWxsPSIjQzlENkU3Ii8+CiAgPHBhdGggZD0iTTEwMCAxMDhoNTZNMTAwIDEyOGg1Nk0xMDAgMTQ4aDM0IiBzdHJva2U9IiMxQjNBNjMiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBvcGFjaXR5PSIwLjU1Ii8+CiAgPGNpcmNsZSBjeD0iMTY4IiBjeT0iMTc2IiByPSIzNCIgZmlsbD0iIzJGNkZCNSIvPgogIDxwYXRoIGQ9Ik0xNjggMTYwdjI2bTAgMC0xMS0xMW0xMSAxMSAxMS0xMSIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSIvPgo8L3N2Zz4K",
+      "author": "lesotter",
+      "repository": {
+        "url": "https://github.com/lesotter/dsh-plugins",
+        "directory": "dsh-session-pdf"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1797418592,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/lesotter/dsh-plugins",
+            "commit": "756ebde640d1bbc7aa115f383716093baf1f4763",
+            "path": "dsh-session-pdf"
+          },
+          "engines": {}
+        }
+      ]
+    }
+  ]
+}
