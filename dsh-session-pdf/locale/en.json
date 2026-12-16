@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "title": "Session PDF export",
+    "description": "Adds Export as PDF to a session's more-actions menu and to the right-click menu on a session row. Produces a question-and-answer PDF: each prompt, then the assistant's formatted answer, with a cover page and page numbers.",
+    "detail": "docs/DETAIL.md"
+  },
+  "menu": {
+    "exportPdf": "Export as PDF",
+    "exportPdfBusy": "Preparing PDF…"
+  },
+  "toast": {
+    "started": "Session PDF is downloading",
+    "printView": "Opened a print view: choose Save as PDF",
+    "failed": "Session PDF export failed"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "title": "会话 PDF 导出",
+    "description": "在会话的更多操作菜单和会话行右键菜单中加入“导出为 PDF”。生成问答版 PDF：每条提问加助手的排版后回答，带封面与页码。",
+    "detail": "docs/DETAIL.md"
+  },
+  "menu": {
+    "exportPdf": "导出为 PDF",
+    "exportPdfBusy": "正在生成 PDF…"
+  },
+  "toast": {
+    "started": "正在下载会话 PDF",
+    "printView": "已打开打印视图：请选择“另存为 PDF”",
+    "failed": "会话 PDF 导出失败"
+  }
+}

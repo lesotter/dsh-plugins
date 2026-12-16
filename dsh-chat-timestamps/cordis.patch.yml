@@ -1,0 +1,3 @@
+- insert:
+    - id: chat-timestamps
+      name: '@local/dsh-chat-timestamps'

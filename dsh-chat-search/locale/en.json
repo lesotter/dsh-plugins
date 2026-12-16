@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Search in conversation",
+    "description": "Adds a magnifying-glass button to the Session header. Clicking it opens a search bar above the composer for the current conversation: type to match text in the loaded user, steering, and assistant messages, use Previous/Next or Enter/Shift+Enter to move through matches, and click a result to scroll to that message in the Chat view. The current match is outlined. Esc or the Close button hides the search bar; the query stays for the next time it opens. The search covers the loaded conversation window, not older history pages that have not been loaded, and does not search tool-call arguments or injected context rows. Jumping to a matched message requires the Chat view to be visible."
+  }
+}

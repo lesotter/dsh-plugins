@@ -1,0 +1,3 @@
+- insert:
+    - id: session-pdf-export
+      name: '@local/dsh-session-pdf'

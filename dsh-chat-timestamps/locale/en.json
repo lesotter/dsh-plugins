@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Message timestamps",
+    "description": "Shows an always-visible date and time stamp above each of your messages and at the end of each assistant reply in Chat. Times are shown in the browser's local time zone with the full date, hour, minute, and second; hovering a stamp shows the full weekday, date, time, and zone. The stamp stays visible on older messages instead of appearing only on hover."
+  }
+}
